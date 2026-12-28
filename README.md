@@ -196,9 +196,9 @@ Platform for mastering web automation with hands-on practice. Provides rich UI c
 
 <div align="center">
   
-![Viral's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Viral-Gajera&show_icons=true&theme=radical)
+![Viral's GitHub Stats](https://github-stats-extended.vercel.app/api?username=Viral-Gajera&show_icons=true&theme=radical)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Viral-Gajera&layout=compact&theme=radical)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Viral-Gajera&layout=compact&theme=radical)
 
 </div>
 
