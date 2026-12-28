@@ -7,7 +7,7 @@
   <a href="https://x.com/ViralGajera218"><img width="23%" src="https://img.shields.io/badge/Twitter-@ViralGajera218-1DA1F2?style=for-the-badge&logo=twitter" alt="Twitter" /></a>
 </p>
 
-## 🚀 About Me
+## About Me
 
 I'm a **Software Engineer & Full Stack Web Developer** passionate about building innovative solutions that make a difference. Currently working at **Tata Consultancy Services**, developing cutting-edge B2B software for enterprise clients.
 
@@ -18,7 +18,7 @@ I'm a **Software Engineer & Full Stack Web Developer** passionate about building
 - 📍 Based in Rajkot, Gujarat, India
 - 📫 Reach me at: **viral.gajera218@gmail.com**
 
-## 💼 Professional Experience
+## Professional Experience
 
 **Software Engineer** @ Tata Consultancy Services _(Jan 2025 - Present)_
 
@@ -70,7 +70,7 @@ I'm a **Software Engineer & Full Stack Web Developer** passionate about building
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
-## 🌟 Featured Projects
+## Featured Projects
 
 ### [JustPark](https://github.com/Viral-Gajera/justpark) - Parking Spot Management System
 
@@ -98,7 +98,7 @@ Platform for mastering web automation with hands-on practice. Provides rich UI c
 
 **Tech:** Next.js, React, TailwindCSS, ShadCn UI
 
-## 🏆 Achievements
+## Achievements
 
 - 🥇 **Top Graduate** - Marwadi University (9.86 CGPA)
 - 💰 **Government Funding** - Secured for GlucoSense project
@@ -106,7 +106,7 @@ Platform for mastering web automation with hands-on practice. Provides rich UI c
 - 💻 **LeetCode** - Global ranking under 740,000
 - 🎓 **Academic Excellence** - 98.70% in HSC, 99.17% in SSC
 
-## 📜 Certifications
+## Certifications
 
 - ☁️ **Microsoft Azure Fundamentals** - Microsoft Certified
 - 💾 **Database Programming with SQL** - Oracle Certified
@@ -120,7 +120,7 @@ Platform for mastering web automation with hands-on practice. Provides rich UI c
   <img width="56%" src="https://github-stats-extended.vercel.app/api?username=Viral-Gajera&show_icons=true&theme=radical" alt="Viral's GitHub Stats" />
 </p>
 
-## 📫 Let's Connect!
+## Let's Connect!
 
 I'm always open to discussing new projects, creative ideas, or opportunities to collaborate!
 
