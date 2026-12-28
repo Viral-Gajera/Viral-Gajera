@@ -1,13 +1,11 @@
 # Hey There, I'm Viral Gajera <img width="30px" height="30px" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" />
 
-<div>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-viral--gajera.vercel.app-blue?style=for-the-badge&logo=vercel)](https://viral-gajera.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-gajera--viral-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/gajera-viral)
-[![LeetCode](https://img.shields.io/badge/LeetCode-viral__gajera-FFA116?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/viral_gajera/)
-[![Twitter](https://img.shields.io/badge/Twitter-@ViralGajera218-1DA1F2?style=for-the-badge&logo=twitter)](https://x.com/ViralGajera218)
-
-</div>
+<p align="center">
+  <a href="https://viral-gajera.vercel.app/"><img width="31%" src="https://img.shields.io/badge/Portfolio-viral--gajera.vercel.app-blue?style=for-the-badge&logo=vercel" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/gajera-viral"><img width="20%" src="https://img.shields.io/badge/LinkedIn-gajera--viral-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/viral_gajera/"><img width="23%" src="https://img.shields.io/badge/LeetCode-viral__gajera-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" /></a>
+  <a href="https://x.com/ViralGajera218"><img width="23%" src="https://img.shields.io/badge/Twitter-@ViralGajera218-1DA1F2?style=for-the-badge&logo=twitter" alt="Twitter" /></a>
+</p>
 
 ## 🚀 About Me
 
