@@ -19,6 +19,6 @@ Welcome to my GitHub! I use this space for source code, side projects, automatio
 ## GitHub Stats
 
 <p>
-  <img width="42.5%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Viral-Gajera&layout=compact&theme=radical" alt="Top Languages" />
-  <img width="56%" src="https://github-stats-extended.vercel.app/api?username=Viral-Gajera&show_icons=true&theme=radical" alt="Viral's GitHub Stats" />
+  <img width="42.5%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Viral-Gajera&layout=compact&theme=dark" alt="Top Languages" />
+  <img width="56%" src="https://github-stats-extended.vercel.app/api?username=Viral-Gajera&show_icons=true&theme=dark" alt="Viral's GitHub Stats" />
 </p>
