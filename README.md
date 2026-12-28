@@ -118,7 +118,7 @@ Platform for mastering web automation with hands-on practice. Provides rich UI c
 ## 📊 GitHub Stats
 
 <p>
-  <img width="42%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Viral-Gajera&layout=compact&theme=radical" alt="Top Languages" />
+  <img width="42.5%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Viral-Gajera&layout=compact&theme=radical" alt="Top Languages" />
   <img width="56%" src="https://github-stats-extended.vercel.app/api?username=Viral-Gajera&show_icons=true&theme=radical" alt="Viral's GitHub Stats" />
 </p>
 
